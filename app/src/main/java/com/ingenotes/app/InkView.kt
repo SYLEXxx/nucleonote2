@@ -51,7 +51,7 @@ class InkView @JvmOverloads constructor(
     private val undoStack = ArrayDeque<Change>()
     private val redoStack = ArrayDeque<Change>()
 
-    fun setPage(p: Page?) {
+    fun loadPage(p: Page?) {
         page = p
         activeStroke = null
         undoStack.clear()

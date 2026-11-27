@@ -107,7 +107,7 @@ class EditorActivity : AppCompatActivity() {
     private fun showPage(index: Int) {
         val n = note ?: return
         pageIndex = index.coerceIn(0, n.pages.size - 1)
-        inkView.setPage(n.pages[pageIndex])
+        inkView.loadPage(n.pages[pageIndex])
         updatePageLabel()
     }
 
