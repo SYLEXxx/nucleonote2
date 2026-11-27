@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IngéNotes</string>
+    <string name="main_subtitle">Cours, formules et croquis — organisés par matière</string>
+    <string name="add_subject">Ajouter une matière</string>
+    <string name="add_note">Nouvelle note</string>
+    <string name="empty_subjects">Aucune matière.\nAppuyez sur ＋ pour commencer.</string>
+    <string name="empty_notes">Aucune note.\nAppuyez sur ＋ pour créer votre première page.</string>
+    <string name="search_hint">Rechercher dans les notes…</string>
+</resources>
